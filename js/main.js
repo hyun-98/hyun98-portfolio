@@ -73,7 +73,7 @@ const CERTIFICATIONS = [
 const PROJECTS = [
   {
     icon: '🛒',
-    name: 'travel_hub',
+    name: 'travel_hub [TEAM_PROJECT]',
     desc: 'Spring Boot 기반 이커머스 RESTful API. 주문, 결제, 재고 관리 기능 구현.',
     tags: ['Java', 'Spring Boot', 'JPA', 'MySQL'],
     lang: 'Java',
@@ -83,7 +83,7 @@ const PROJECTS = [
   },
   {
     icon: '⚡',
-    name: 'music_playlist_web',
+    name: 'music_playlist_web [TEAM_PROJECT]',
     desc: 'WebSocket과 Redis Pub/Sub을 활용한 실시간 채팅 서버.',
     tags: ['Spring', 'WebSocket', 'Redis'],
     lang: 'Java',
@@ -93,7 +93,7 @@ const PROJECTS = [
   },
   {
     icon: '🔐',
-    name: 'clone pages template',
+    name: 'clone pages template [SOLO_PROJECT]',
     desc: '사내 보안 인식 제고를 위한 피싱 메일 훈련 시스템의 클론 페이지를 HTML로 구현했습니다.\n실제 피싱 공격 패턴을 모사한 랜딩 페이지를 제작하여 임직원 보안 훈련 캠페인에 활용했습니다.',
     tags: ['HTML', 'CSS', 'JavaScript'],
     lang: 'HTML',
